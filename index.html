@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio - Analista de Sistemas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <button id="botao-tema" class="botao-tema">🌙 Modo Escuro</button>
+    <header>
+        <img src="minha-foto.jpg" alt="Foto de [Seu Nome]" class="foto-perfil">
+        <h1>JOSE ALFREDO DE NOGUEIRA </h1>
+        <p>Aspiring Systems Analyst & Developer</p>
+    </header>
+
+    <section id="sobre">
+        <h2>Sobre Mim</h2>
+        <p>Estudante de análise de sistemas focado em criar soluções eficientes e sites dinâmicos.</p>
+    </section>
+
+    <section id="habilidades">
+        <h2>Habilidades Técnicas</h2>
+
+        <div class="habilidade">
+            <span>HTML5</span>
+            <div class="barra-progresso">
+                <div class="nivel" style="width: 90%;"></div>
+            </div>
+        </div>
+
+        <div class="habilidade">
+            <span>CSS3</span>
+            <div class="barra-progresso">
+                <div class="nivel" style="width: 75%;"></div>
+            </div>
+        </div>
+
+        <div class="habilidade">
+            <span>Lógica de Programação</span>
+            <div class="barra-progresso">
+                <div class="nivel" style="width: 85%;"></div>
+            </div>
+        </div>
+
+        <div class="habilidade">
+            <span>Análise de Dados</span>
+            <div class="barra-progresso">
+                <div class="nivel" style="width: 70%;"></div>
+            </div>
+        </div>
+    </section>
+    <section id="projetos">
+        <h2>Meus Projetos e Estudos</h2>
+        <div class="container-cards">
+
+            <div class="card">
+                <h3>Análise de Probabilidade</h3>
+                <p>Estudo lógico sobre mecânica e riscos em plataformas de jogos (Ex: Aviator).</p>
+                <span class="tag">Lógica</span>
+            </div>
+
+            <div class="card">
+                <h3>Otimização de Performance</h3>
+                <p>Projeto focado em deixar computadores mais rápidos e dinâmicos para trabalho.</p>
+                <span class="tag">Hardware</span>
+            </div>
+
+            <div class="card">
+                <h3>Desenvolvimento Web</h3>
+                <p>Criação deste portfólio pessoal utilizando HTML5, CSS3 e animações.</p>
+                <span class="tag">Frontend</span>
+            </div>
+
+        </div>
+    </section>
+    <section id="contato-form">
+        <h2>Deixe uma Mensagem</h2>
+        <p>Interessado em análise de sistemas ou parcerias? Entre em contato!</p>
+
+        <form action="#" method="POST">
+            <div class="campo">
+                <label for="nome">Seu Nome:</label>
+                <input type="text" id="nome" name="nome" placeholder="Ex: João Silva" required>
+            </div>
+
+            <div class="campo">
+                <label for="email">Seu E-mail:</label>
+                <input type="email" id="email" name="email" placeholder="email@exemplo.com" required>
+            </div>
+
+            <div class="campo">
+                <label for="assunto">Assunto:</label>
+                <select id="assunto" name="assunto">
+                    <option value="analise">Análise de Sistemas</option>
+                    <option value="site">Criação de Sites</option>
+                    <option value="hardware">Otimização de PC</option>
+                    <option value="outro">Outro</option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" rows="5" placeholder="Como posso ajudar?"></textarea>
+            </div>
+
+            <button type="submit" class="botao-enviar">Enviar Mensagem</button>
+        </form>
+    </section>
+
+    <footer>
+        <h2>Vamos conversar?</h2>
+        <div class="contatos">
+            <a href="https://wa.me/5511999999999" target="_blank" class="botao whatsapp">
+                Falar no WhatsApp
+            </a>
+
+            <a href="mailto:seuemail@exemplo.com" class="botao email">
+                Enviar E-mail
+            </a>
+        </div>
+        <p>&copy; 2026 - Desenvolvido por [Seu Nome]</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+
+
+</html>
